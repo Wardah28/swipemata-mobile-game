@@ -42,4 +42,36 @@ This file documents the team's game design and engineering decisions.
 
 **Who:** Wardah Abu Freih
 
+
+
+## Milestone 2 — Android Configuration Decision
+
+**Decision:** Use Minimum API Level 29 (Android 10).
+
+**Reason:**
+API Level 29 provides compatibility with Android 10
+and newer devices while keeping the supported
+Android version range reasonably broad.
+
+**Implementation:**
+The Android minimum API level is configured in
+Unity Player Settings.
+
+**AI Assistance:**
+ChatGPT was used as a development assistant for
+Unity UI setup, scene navigation, Android build
+configuration, troubleshooting, and documentation.
+
+The suggested steps were reviewed and applied
+manually in Unity. The Home → Level → Home
+navigation was tested in the Unity Editor.
+
+**Outcome:**
+The Android APK was built successfully using Unity.
+
+
+The Home → Level → Home flow was also verified on a physical Android device.
+
+
+
   

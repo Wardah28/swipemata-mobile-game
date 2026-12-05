@@ -1,0 +1,14 @@
+{
+  "friendlyName": "Android Classic Portrait 9:16 (720x1280)",
+  "version": 1,
+  "screens": [
+    {
+      "width": 720,
+      "height": 1280,
+      "dpi": 320.0
+    }
+  ],
+  "systemInfo": {
+    "operatingSystem": "Android"
+  }
+}

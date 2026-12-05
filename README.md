@@ -31,3 +31,34 @@ The Milestone 2 implementation uses greybox UI.
 
 
 
+
+## Milestone 2 — Android Greybox
+
+### Project Information
+- Game: Swipemata
+- Engine: Unity 6.6.7f1
+- Platform: Android (Portrait)
+- Scenes: Home and Level
+- Scene Navigation: Home → Level → Home
+- Minimum Android API Level: 29
+
+### Unity Project
+The Unity project is located in the [Swipemata folder](Swipemata/).
+
+### Device Simulator Screenshots
+- [Notched Phone Screenshot](docs/milestone-2/simulator_notched.png)
+- [Classic 16:9 Phone Screenshot](docs/milestone-2/simulator_16x9.png)
+
+### Real Device Demonstration
+- [Watch the Android Demo Video](docs/milestone-2/phone_demo.mp4)
+
+### Implementation
+The milestone includes a Home screen and a Level screen,
+responsive Canvas UI, safe-area handling, and scene
+navigation using the ScreenFlow script.
+
+### Development Notes
+Android configuration decisions and AI-assisted
+development notes are documented in [DECISIONS.md](DECISIONS.md).
+
+

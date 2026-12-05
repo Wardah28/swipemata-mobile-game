@@ -32,3 +32,23 @@ crashlytics-build.properties
 # Secrets: never commit signing keys
 *.keystore
 *.jks
+
+
+
+# Unity generated files
+/Swipemata/[Ll]ibrary/
+/Swipemata/[Tt]emp/
+/Swipemata/[Oo]bj/
+/Swipemata/[Ll]ogs/
+/Swipemata/[Uu]serSettings/
+/Swipemata/[Mm]emoryCaptures/
+
+# Build outputs
+/Swipemata/[Bb]uild/
+/Swipemata/[Bb]uilds/
+*.apk
+*.aab
+
+# Local editor files
+.vs/
+.idea/
