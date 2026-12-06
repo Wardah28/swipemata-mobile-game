@@ -52,3 +52,7 @@ crashlytics-build.properties
 # Local editor files
 .vs/
 .idea/
+
+/Swipemata/.utmp/
+
+
