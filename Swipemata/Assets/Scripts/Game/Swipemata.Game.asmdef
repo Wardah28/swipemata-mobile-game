@@ -1,0 +1,17 @@
+{
+    "name": "Swipemata.Game",
+    "rootNamespace": "",
+    "references": [
+        "GUID:476126f77a51cd844a374d9ef63ee1fc",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
