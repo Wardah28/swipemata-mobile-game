@@ -74,4 +74,42 @@ The Home → Level → Home flow was also verified on a physical Android device.
 
 
 
+
+## 2026-12-06 — Save Data Through an Interface
+
+**Decision:** Use ISaveService instead of accessing
+PlayerPrefs directly from game screens.
+
+**Alternatives:**
+- Access PlayerPrefs directly from UI scripts.
+- Use ISaveService with a separate SaveService.
+- Use a cloud-based saving system.
+
+**Chosen solution:**
+ISaveService with SaveService.
+
+**Reason:**
+Separating game logic from data storage makes
+the code easier to maintain, test, and extend.
+
+Home accesses saved data through Services.
+SaveService is responsible for PlayerPrefs.
+
+SettingsService also uses ISaveService to
+persist the SoundOn preference.
+
+**AI Usage:**
+ChatGPT assisted with the service architecture
+and C# implementation. The code was reviewed
+and tested manually in Unity Editor.
+
+**Verification:**
+- DNA Sparks persist between Play Mode sessions.
+- SoundOn persists between Play Mode sessions.
+- Bootstrap initializes both services in order.
+- No Console errors were observed during testing.
+
+
+
+
   

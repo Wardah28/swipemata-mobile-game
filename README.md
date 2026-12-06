@@ -62,3 +62,16 @@ Android configuration decisions and AI-assisted
 development notes are documented in [DECISIONS.md](DECISIONS.md).
 
 
+
+## Milestone 3 — Architecture
+
+The game starts in the Bootstrap scene, initializes
+SaveService and SettingsService in order, and then
+opens Home.
+
+### Architecture Diagram
+
+![Swipemata Architecture](docs/milestone-3/architecture.png)
+
+
+
