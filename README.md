@@ -75,3 +75,44 @@ opens Home.
 
 
 
+
+## Milestone 4 — Playable Loop & Economy
+
+### Implemented Features
+
+- **Playable Loop:** Players can enter Level 1, trigger WIN or LOSE, and return to Home.
+- **Win Reward:** Winning grants 25 DNA Sparks. Losing grants no reward.
+- **Config Service:** Economy values are managed through an `EconomyConfig` ScriptableObject.
+- **Upgrade System:** Players can purchase robot upgrades using DNA Sparks.
+- **Persistence:** Coins, robot upgrade levels, and sound settings are saved between application sessions.
+- **Visual Art:** Home screen background, neon UI buttons, DNA Sparks icon, and Android application icon.
+
+### Economy Configuration
+
+| Parameter | Value |
+|---|---:|
+| Starting Coins | 0 |
+| Win Reward | 25 |
+| First Upgrade Price | 50 |
+| Upgrade Price Growth | 1.5 |
+
+### Economy Sheet
+
+[View the Swipemata Economy Sheet](https://docs.google.com/spreadsheets/d/1qVrZLXdrXeZ7m2-8xTsDCrWH8NkPyiKp/edit)
+
+Both economy balance checks return **Yes**, based on an assumed average of three wins per session.
+
+### Documentation
+
+- [Economy and Design Decisions](DECISIONS.md)
+- [Art Credits](CREDITS.md)
+
+### Testing
+
+The game has been built and installed on a physical Android device. The Home screen, gameplay navigation, persistence, and Android application icon have been tested.
+
+Full visual polish of the Level screen is deferred to future milestones.
+
+
+
+

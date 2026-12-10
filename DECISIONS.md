@@ -112,4 +112,32 @@ and tested manually in Unity Editor.
 
 
 
+### Milestone 4 — Visual Art Scope
+
+**Decision:** Complete the required Home screen artwork and Android app icon during Milestone 4. Defer full visual polish of the Level board, robot character, crystals, and CIRCLE/LINE/ZIGZAG controls to later milestones.
+
+**Rationale:** Prioritize the playable loop, persistent economy, upgrade system, and required deliverables while keeping the Level screen functional. Full visual consistency across all gameplay elements will be addressed in future development stages.
+
+
+
+### Milestone 4 — Economy Design Decisions
+
+**Decision:** Use a configuration-driven economy with the following values:
+
+- Starting Coins: 0 DNA Sparks
+- Win Reward: 25 DNA Sparks
+- First Upgrade Price: 50 DNA Sparks
+- Upgrade Price Growth: 1.5
+
+**Rationale:** Players can afford their first robot upgrade after two wins, creating an early sense of progression. The 1.5 growth multiplier increases upgrade costs gradually while keeping later upgrades achievable.
+
+**Economy Validation:** The Economy Sheet uses an assumed average of three wins per session. Both economy balance checks return "Yes" under this assumption.
+
+**Future Review:** Revisit the three-wins-per-session assumption after Milestone 6. If rewards, upgrade prices, or gameplay pacing change, update the Economy Sheet and verify both balance checks again.
+
+**Implementation Note:** Upgrade prices are calculated from `EconomyConfig`, and player progress is persisted using the save service.
+
+
+
+
   

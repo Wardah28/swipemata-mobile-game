@@ -14,18 +14,18 @@ public class HomeServicesUI : MonoBehaviour
     {
         Refresh();
     }
-
+/*
     public void AddTenCoins()
     {
         if (!Services.IsReady)
             return;
 
-        int coins = Services.Save.GetInt(CoinsKey, 100);
+        int coins = Services.Save.GetInt(CoinsKey, Services.Config.Economy.StartingCoins);  //Services.Save.GetInt(CoinsKey, 100);
         Services.Save.SetInt(CoinsKey, coins + 10);
 
         Refresh();
     }
-
+*/
     public void ToggleSound()
     {
         if (!Services.IsReady)
@@ -35,7 +35,7 @@ public class HomeServicesUI : MonoBehaviour
         Refresh();
     }
 
-    private void Refresh()
+    public void Refresh()   //private void Refresh()
     {
         if (!Services.IsReady)
         {
@@ -45,7 +45,8 @@ public class HomeServicesUI : MonoBehaviour
 
         if (coinsText != null)
         {
-            int coins = Services.Save.GetInt(CoinsKey, 100);
+            int coins = Services.Save.GetInt(CoinsKey, Services.Config.Economy.StartingCoins);
+            //int coins = Services.Save.GetInt(CoinsKey, 100);
             coinsText.text = "DNA Sparks: " + coins;
         }
 

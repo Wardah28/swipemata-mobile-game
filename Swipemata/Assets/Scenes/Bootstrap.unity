@@ -163,6 +163,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d61f8bb8e66191744be23c19ac2e824d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Swipemata.Game::Bootstrapper
+  economyConfig: {fileID: 11400000, guid: 205b52419400a8f4bbf10857f76c5a9f, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
